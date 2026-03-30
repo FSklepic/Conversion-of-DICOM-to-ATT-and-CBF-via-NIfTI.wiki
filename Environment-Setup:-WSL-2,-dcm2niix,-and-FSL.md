@@ -1,4 +1,4 @@
-# Environment Setup: WSL 2, dcm2niix, and FSL
+
 
 This guide will walk you through setting up the necessary tools for medical image processing on Windows. We will install WSL 2 (a Linux subsystem inside Windows) and two essential applications: dcm2niix and FSL.
 
