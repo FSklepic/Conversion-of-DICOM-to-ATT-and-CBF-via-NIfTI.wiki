@@ -25,13 +25,13 @@ WSL 2 allows you to run Linux tools directly on Windows without needing a separa
 
 8. Once you are done with that press **Windows + R** and than write **%UserProfile%** and press Enter
 9. Search for .wslconfig file, if it doesn't exist create it (**Right click -> New -> Text Document** and call it .wslconfig and be sure to remove .txt extension if there is one)
-10. Enter data to allocate more RAM to wsl by writting inside of document
+10. Enter data to allocate more RAM to wsl by writing inside of document
    ```txteditor
    [wsl2]
-   # Limit RAM usage (be sure to leave Wintows at least 4GB of RAM)
+   # Limit RAM usage (be sure to leave Windows at least 4GB of RAM)
    memory=12GB 
 
-   # Optional: Nubmer of cores to allocate
+   # Optional: Number of cores to allocate
    processors=6
    ```  
 11. Reset wsl
