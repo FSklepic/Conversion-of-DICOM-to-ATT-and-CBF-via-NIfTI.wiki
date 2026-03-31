@@ -71,6 +71,7 @@ IMPORTANT: FSL is a very large package. The installation typically takes 10 to 2
 
 1. Download and run the installer script:
    ``` bash
+   sudo apt install bzip2
    curl -Ls https://fsl.fmrib.ox.ac.uk/fsldownloads/fslconda/releases/getfsl.sh | bash
    ```
 
