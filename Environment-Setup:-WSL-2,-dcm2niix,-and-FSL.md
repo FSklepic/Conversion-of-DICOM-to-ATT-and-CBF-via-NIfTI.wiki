@@ -81,7 +81,12 @@ IMPORTANT: FSL is a very large package. The installation typically takes 10 to 2
    ``` bash
    fslmaths
    ```
-
+5. Create new folder inside home directory (inside this directory we will store all DICOM files):
+   ``` bash
+   cd ~
+   mkdir Data
+   cd Data
+   ```
 ---
 
 ### Sources and Documentation
