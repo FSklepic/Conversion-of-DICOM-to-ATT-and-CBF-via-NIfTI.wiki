@@ -1,4 +1,3 @@
-# ASL Neuroimaging Pipeline: Complete Guide (Canon Galan 3T)
 
 This guide provides a comprehensive walkthrough for setting up the environment and executing the processing pipeline for Arterial Spin Labeling (ASL) data, optimized for the Canon Galan 3T system.
 
