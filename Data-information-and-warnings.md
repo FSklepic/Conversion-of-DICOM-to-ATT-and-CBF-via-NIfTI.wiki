@@ -2,7 +2,7 @@
 
 This set of commands and parameters for **oxford_asl** is optimized **exclusively** for:
 
-* **Scanner:** Canon Galan 3T (Thalassotherapia Opatija)
+* **Scanner:** Canon Galan 3T
 * **Sequence:** 3D ASL (pCASL) with PD (M0) image labeled "3D PD TI = 2600"
 
 ---
